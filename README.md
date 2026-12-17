@@ -1,4 +1,4 @@
-<p align="center"><img src="terminal.svg" alt="Mouhcine Akerzoul, technicien spécialisé en IA à Casablanca, ouvert aux offres d'emploi. Projets : SmartWaste AI, ENERGIA PRO, Cassandra sur Azure, Hadoop." width="100%"></p>
+<p align="center"><img src="terminal.svg" alt="Mouhcine Akerzoul, technicien spécialisé en IA à Casablanca, certifié IBM et Google. Projets : SmartWaste AI, ENERGIA PRO, Cassandra sur Azure, Hadoop." width="100%"></p>
 
 Je construis des systèmes d'IA qui sortent de l'écran : un modèle de vision, une API, une carte électronique et des moteurs qui travaillent ensemble.
 
